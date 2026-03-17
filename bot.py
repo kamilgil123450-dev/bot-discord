@@ -41,4 +41,4 @@ async def on_message(message):
 
     await bot.process_commands(message)
 
-bot.run(os.getenv("TOKEN"))
+bot.run(os.getenv("MTQ4MzU0NDYxNjk1MDAzODYzNw.GmLutM.jhzLdp7DesTkXfSjxeJlEeZ5XzHMsEIswPgz7c"))
